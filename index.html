@@ -1,11 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>HOTEL 400 — Interactive Urban Stay</title>
-
+    <link rel="icon" type="image/svg+xml" href="/public/logo.avif" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -42,7 +41,7 @@
             <a href="#eat" class="fs-link">EAT &amp; DRINK</a>
             <a href="#meet" class="fs-link">MEET &amp; CHILL</a>
         </div>
-        <p class="fs-foot">SELF CHECK-IN • OPEN 24/7 • CITY CENTRE</p>
+        <p class="footer-note">SELF CHECK-IN • OPEN 24/7 • CITY CENTRE</p>
     </nav>
 
     <section class="hero" id="top">
@@ -51,7 +50,6 @@
             alt="Hotel 400 Exterior" />
         <div class="hero-shade"></div>
 
-        <!-- Draggable Interactive Pink Sticker -->
         <div class="sticker-badge reveal-pop" id="guaranteeSticker" title="Drag me anywhere!">
             <strong>Best price<br />guarantee</strong>
             <span id="stickerSub">DRAG ME • 15% OFF</span>
@@ -62,7 +60,6 @@
             <p class="hero-sub reveal-up">*smart self-check-in &amp; rooftop lounge</p>
         </div>
 
-        <!-- Scroll-Scrubbed Giant Cutout Brand Number -->
         <div class="hero-cutout-num" id="heroCutout">400</div>
     </section>
 
@@ -195,58 +192,19 @@
 
     <footer class="footer">
         <div class="footer-top">
-            <div>
-                <strong>HOTEL 400</strong>
-                <p>Central Boulevard 42 • Open 24 Hours</p>
-            </div>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <ul class="footer-links">
+                    <li><a href="#welcome">WELCOME</a></li>
+                    <li><a href="#rooms">ROOMS &amp; SUITES</a></li>
+                    <li><a href="#eat">EAT &amp; DRINK</a></li>
+                    <li><a href="#meet">MEET &amp; CHILL</a></li>
+                </ul>
+                <p class="footer-note">SELF CHECK-IN • OPEN 24/7 • CITY CENTRE</p>
+            </nav>
             <button class="outline-pill white magnetic" id="backTop">BACK TO TOP ↑</button>
         </div>
-        <div class="footer-giant">400</div>
     </footer>
-    <nav class="fs-overlay" id="fsOverlay">
-    <div class="fs-links">
-        <a href="#welcome" class="fs-link">WELCOME</a>
-        <a href="#rooms" class="fs-link">ROOMS &amp; SUITES</a>
-        <a href="#eat" class="fs-link">EAT &amp; DRINK</a>
-        <a href="#meet" class="fs-link">MEET &amp; CHILL</a>
-    </div>
-    <p class="fs-foot">SELF CHECK-IN • OPEN 24/7 • CITY CENTRE</p>
-</nav>
 
-    <!-- <header class="top-header" id="topHeader">
-        <div class="header-left">
-            <button class="hamburger-btn magnetic" id="menuToggle" aria-label="Menu">
-                <span></span><span></span><span></span>
-            </button>
-            <button class="lang-pill magnetic" id="langToggle">EN</button>
-        </div>
-
-        <a href="#top" class="brand-logo">
-            <small>HOTEL</small>
-            <strong>400</strong>
-        </a>
-
-        <button class="book-pill magnetic open-drawer" id="headerBookBtn">BOOK</button>
-    </header> -->
-
-    <!-- <section class="hero" id="top">
-        <img class="hero-bg" id="heroBg"
-            src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=85"
-            alt="Hotel 400 Exterior" />
-        <div class="hero-shade"></div>
-
-        <div class="sticker-badge reveal-pop" id="guaranteeSticker" title="Drag me anywhere!">
-            <strong>Best price<br />guarantee</strong>
-            <span id="stickerSub">DRAG ME • 15% OFF</span>
-        </div>
-
-        <div class="hero-center-copy">
-            <h1 class="hero-headline reveal-up">YOUR HOME BASE<br />IN THE HEART OF<br />THE CITY</h1>
-            <p class="hero-sub reveal-up">*smart self-check-in &amp; rooftop lounge</p>
-        </div>
-
-        <div class="hero-cutout-num" id="heroCutout">400</div>
-    </section> -->
 
     
     <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
