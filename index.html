@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HOTEL 400 — Interactive Urban Stay</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&family=Lora:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <header class="top-header" id="topHeader">
+        <div class="header-left">
+            <button class="hamburger-btn magnetic" id="menuToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <button class="lang-pill magnetic" id="langToggle">EN</button>
+        </div>
+
+        <a href="#top" class="brand-logo">
+            <small>HOTEL</small>
+            <strong>400</strong>
+        </a>
+
+        <button class="book-pill magnetic open-drawer" id="headerBookBtn">BOOK</button>
+    </header>
+
+    <nav class="fs-overlay" id="fsOverlay">
+        <div class="fs-links">
+            <a href="#welcome" class="fs-link">WELCOME</a>
+            <a href="#rooms" class="fs-link">ROOMS &amp; SUITES</a>
+            <a href="#eat" class="fs-link">EAT &amp; DRINK</a>
+            <a href="#meet" class="fs-link">MEET &amp; CHILL</a>
+        </div>
+        <p class="fs-foot">SELF CHECK-IN • OPEN 24/7 • CITY CENTRE</p>
+    </nav>
+
+    <section class="hero" id="top">
+        <img class="hero-bg" id="heroBg"
+            src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=85"
+            alt="Hotel 400 Exterior" />
+        <div class="hero-shade"></div>
+
+        <!-- Draggable Interactive Pink Sticker -->
+        <div class="sticker-badge reveal-pop" id="guaranteeSticker" title="Drag me anywhere!">
+            <strong>Best price<br />guarantee</strong>
+            <span id="stickerSub">DRAG ME • 15% OFF</span>
+        </div>
+
+        <div class="hero-center-copy">
+            <h1 class="hero-headline reveal-up">YOUR HOME BASE<br />IN THE HEART OF<br />THE CITY</h1>
+            <p class="hero-sub reveal-up">*smart self-check-in &amp; rooftop lounge</p>
+        </div>
+
+        <!-- Scroll-Scrubbed Giant Cutout Brand Number -->
+        <div class="hero-cutout-num" id="heroCutout">400</div>
+    </section>
+
+    <section class="welcome-section" id="welcome">
+        <div class="pill-marquee-wrap">
+            <div class="pill-marquee-track" id="pillMarquee">
+                <a href="#rooms" class="outline-pill magnetic">ROOMS</a>
+                <a href="#eat" class="outline-pill magnetic">EAT &amp; DRINK</a>
+                <a href="#meet" class="outline-pill magnetic">MEET &amp; CHILL</a>
+                <span class="outline-pill">DOWNTOWN</span>
+                <span class="outline-pill">ROOFTOP BAR</span>
+                <span class="outline-pill">24/7 CHECK-IN</span>
+                <a href="#rooms" class="outline-pill magnetic">ROOMS</a>
+                <a href="#eat" class="outline-pill magnetic">EAT &amp; DRINK</a>
+                <a href="#meet" class="outline-pill magnetic">MEET &amp; CHILL</a>
+                <span class="outline-pill">DOWNTOWN</span>
+            </div>
+        </div>
+
+        <p class="micro-kicker">WELCOME TO THE HOTEL</p>
+        <h2 class="serif-lead reveal-scroll">
+            Hotel 400 is your boutique urban hotel in the heart of the city: 150 rooms, centrally located, digitally
+            managed. Are you ready for good times between the coast, the city and the hills?
+        </h2>
+
+        <div class="featured-photo-box">
+            <img class="parallax-img"
+                src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80"
+                alt="Lobby Lounge" />
+        </div>
+
+        <div class="split-editorial">
+            <p class="serif-body reveal-scroll">
+                We invite you to experience the city and its surroundings as if you were a local. With instant mobile
+                check-in and smart room controls, you enjoy complete flexibility and independence.
+            </p>
+            <p class="serif-body reveal-scroll">
+                Hotel 400 is the perfect central base for your stay: flexible, inspiring, and surprisingly playful.
+            </p>
+            <button class="solid-emerald-pill magnetic open-drawer">ABOUT HOTEL 400</button>
+
+            <img class="offset-small-img parallax-img"
+                src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80"
+                alt="Cozy Room Corner" />
+        </div>
+    </section>
+
+    <section class="rooms-section" id="rooms" data-book-color="#F2C94C">
+        <div class="rooms-intro">
+            <h2 class="chunky-title white bounce-title">ROOMS &amp;<br /><span>SUITES</span></h2>
+            <p class="serif-body light reveal-scroll">
+                Whether you choose a smart double, an urban quad loft, or our rooftop suite, Hotel 400 offers peace,
+                comfort, and bold local design.
+            </p>
+        </div>
+
+        <div class="room-slider-stage" id="roomStage">
+            <div class="room-card-frame" id="roomCardFrame">
+                <img id="roomImg"
+                    src="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=1200&q=85"
+                    alt="Room Preview" />
+                <div class="room-card-shade"></div>
+
+                <div class="room-card-overlay">
+                    <span class="swipe-hint">← SWIPE OR USE ARROWS →</span>
+                    <div class="room-title-row">
+                        <button class="arrow-circle magnetic" id="prevRoom" aria-label="Previous Room">←</button>
+                        <h3 class="room-big-name" id="roomName">URBAN QUAD</h3>
+                        <button class="arrow-circle magnetic" id="nextRoom" aria-label="Next Room">→</button>
+                    </div>
+                    <p class="room-capacity" id="roomCap">1 - 4 people • $185 / night</p>
+                    <button class="ghost-white-pill magnetic" id="inspectRoomBtn">VIEW ROOMS</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="eat-section" id="eat" data-book-color="#A8D5E5">
+        <h2 class="chunky-title emerald bounce-title">EAT &amp;<br /><span>DRINK</span></h2>
+
+        <div class="eat-main-photo">
+            <img class="parallax-img"
+                src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1200&q=85"
+                alt="Signature Cocktails" />
+        </div>
+
+        <div class="eat-copy-block">
+            <p class="serif-body dark reveal-scroll">
+                Breakfast, specialty coffee, street snacks, and late-night cocktails – exactly when you need them. At
+                Eats 400, in the lobby bar, or high above the skyline at Roof 400.
+            </p>
+            <button class="solid-emerald-pill magnetic open-drawer">CHECK OUR OFFERS</button>
+
+            <img class="offset-small-img parallax-img"
+                src="https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=800&q=80"
+                alt="Tapas & Olives" />
+        </div>
+    </section>
+
+    <section class="meet-section" id="meet" data-book-color="#E84C7A">
+        <h2 class="chunky-title emerald bounce-title">MEET &amp;<br /><span>CHILL</span></h2>
+
+        <div class="meet-main-photo">
+            <img class="parallax-img"
+                src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=85"
+                alt="Friends Playing Board Games" />
+        </div>
+
+        <div class="meet-copy-block">
+            <p class="serif-body dark reveal-scroll">
+                Whether you're working in the lobby, hosting a creative workshop, or enjoying a nightcap on the rooftop,
+                Hotel 400 offers inspiring spaces for meetings, games, and everything in between.
+            </p>
+            <button class="solid-emerald-pill magnetic open-drawer">CHECK OUR MEETING ROOMS</button>
+
+            <img class="offset-small-img parallax-img"
+                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+                alt="Coworking Coffee" />
+        </div>
+
+        <div class="stamp-banner">
+            <div class="stamp-card" id="stampCard">
+                <div class="ink-stamp" id="inkStamp">VIP PASS ✓</div>
+                <p class="micro-kicker">CLICK CARD TO STAMP PASS</p>
+                <h3>BOOK YOUR STAY AT 400</h3>
+                <button class="book-pill magnetic open-drawer" style="margin-top: 1.2rem;">BOOK NOW</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div>
+                <strong>HOTEL 400</strong>
+                <p>Central Boulevard 42 • Open 24 Hours</p>
+            </div>
+            <button class="outline-pill white magnetic" id="backTop">BACK TO TOP ↑</button>
+        </div>
+        <div class="footer-giant">400</div>
+    </footer>
+    <nav class="fs-overlay" id="fsOverlay">
+    <div class="fs-links">
+        <a href="#welcome" class="fs-link">WELCOME</a>
+        <a href="#rooms" class="fs-link">ROOMS &amp; SUITES</a>
+        <a href="#eat" class="fs-link">EAT &amp; DRINK</a>
+        <a href="#meet" class="fs-link">MEET &amp; CHILL</a>
+    </div>
+    <p class="fs-foot">SELF CHECK-IN • OPEN 24/7 • CITY CENTRE</p>
+</nav>
+
+    <!-- <header class="top-header" id="topHeader">
+        <div class="header-left">
+            <button class="hamburger-btn magnetic" id="menuToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <button class="lang-pill magnetic" id="langToggle">EN</button>
+        </div>
+
+        <a href="#top" class="brand-logo">
+            <small>HOTEL</small>
+            <strong>400</strong>
+        </a>
+
+        <button class="book-pill magnetic open-drawer" id="headerBookBtn">BOOK</button>
+    </header> -->
+
+    <!-- <section class="hero" id="top">
+        <img class="hero-bg" id="heroBg"
+            src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=85"
+            alt="Hotel 400 Exterior" />
+        <div class="hero-shade"></div>
+
+        <div class="sticker-badge reveal-pop" id="guaranteeSticker" title="Drag me anywhere!">
+            <strong>Best price<br />guarantee</strong>
+            <span id="stickerSub">DRAG ME • 15% OFF</span>
+        </div>
+
+        <div class="hero-center-copy">
+            <h1 class="hero-headline reveal-up">YOUR HOME BASE<br />IN THE HEART OF<br />THE CITY</h1>
+            <p class="hero-sub reveal-up">*smart self-check-in &amp; rooftop lounge</p>
+        </div>
+
+        <div class="hero-cutout-num" id="heroCutout">400</div>
+    </section> -->
+
+    
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Draggable.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
